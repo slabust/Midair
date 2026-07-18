@@ -1,6 +1,6 @@
 # Midair
 
-Minecraft **1v1 midair calculator** with an English desktop GUI.
+Minecraft **1x1 midair calculator** with an English desktop GUI.
 
 Finds **power / gametick** values that land near `.5` block edges for midair timing, with optional power-hammer suggestions.
 
